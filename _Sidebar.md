@@ -1,4 +1,6 @@
 - [Home / 首页](https://github.com/AlonaBot/AlonaBot/wiki)
+- [Skills / 开发技能](https://github.com/AlonaBot/skills)
+- [Documentation repository / 文档仓库](https://github.com/AlonaBot/docs)
 - [Documentation / 完整文档](https://github.com/AlonaBot/AlonaBot/blob/main/docs/index.md)
 - [Discussions / 讨论区](https://github.com/AlonaBot/AlonaBot/discussions)
 - [Report an issue / 报告问题](https://github.com/AlonaBot/AlonaBot/issues/new/choose)

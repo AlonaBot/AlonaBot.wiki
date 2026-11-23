@@ -2,6 +2,13 @@
 
 A lightweight, cross-platform chatbot framework in Go. / 轻量级、跨平台的 Go 聊天机器人框架。
 
+## Organization resources / 组织资源
+
+- [AlonaBot Skills](https://github.com/AlonaBot/skills): Skills for plugin and Agent extension development, Adapter integration, and wire protocol troubleshooting, with installation instructions for AI coding assistants. / 面向插件与 Agent 扩展开发、Adapter 平台接入、Wire 协议排障的技能，仓库提供 AI 编程助手的安装与使用说明。
+- [Documentation repository / 文档仓库](https://github.com/AlonaBot/docs): Source for the user and component developer documentation; contribute documentation fixes and translations here. Read the published site in [English](https://alonabot.github.io/docs/en/) or [简体中文](https://alonabot.github.io/docs/). / 用户与组件开发者文档的源码仓库，可在此提交文档修正与翻译；在线阅读见前面的中英文入口。
+
+## Guides / 使用与开发指南
+
 | Task / 任务 | English | 简体中文 |
 | --- | --- | --- |
 | Project overview / 项目介绍 | [README](https://github.com/AlonaBot/AlonaBot/blob/main/README.md) | [项目介绍](https://github.com/AlonaBot/AlonaBot/blob/main/README.zh-CN.md) |
